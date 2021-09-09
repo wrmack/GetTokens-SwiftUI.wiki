@@ -1,0 +1,2 @@
+
+"Get tokens" does not store any personal information.   The purpose of the app is to display authentication data, including access tokens.   Such tokens grant access to protected resources and so users must be careful to not allow unauthorized access to the display or copies of the display.
