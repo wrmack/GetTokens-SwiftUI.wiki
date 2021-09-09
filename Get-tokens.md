@@ -21,8 +21,9 @@ You may:
 ## Further info
 
 The app [Github page](https://github.com/wrmack/GetTokens-SwiftUI/) has further info on:
-- Solid OIDC specs
 - the design of the app
+- Solid OIDC specs
+- privacy policy
 - acknowledgements 
 - licence 
 
