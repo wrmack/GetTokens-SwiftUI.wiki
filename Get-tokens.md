@@ -1,5 +1,3 @@
-# Get tokens
-
 ## Summary
 
 This app was developed when I started exploring the Solid technology developed by Sir Tim Berners-Lee.  Most Solid development is being undertaken by people highly skilled in web technologies using javascript for coding.  There is very little, if any, development using native apps.  
