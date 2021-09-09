@@ -1,4 +1,4 @@
-Welcome to the GetTokens-SwiftUI wiki!
+# Get tokens
 
 ## Summary
 
