@@ -20,14 +20,6 @@ You may:
 - create an issue on Github here [https://github.com/wrmack/GetTokens-SwiftUI/issues](https://github.com/wrmack/GetTokens-SwiftUI/issues)
 - email me: warwick.mcnaughton@gmail.com
 
-## Further info
-
-The app [Github page](https://github.com/wrmack/GetTokens-SwiftUI/) has further info on:
-- the design of the app
-- Solid OIDC specs
-- privacy policy
-- acknowledgements 
-- licence 
 
 
 
