@@ -10,8 +10,8 @@ The app has a drop-down selection of current providers.
 
 ## Limitations
 
-- not all the providers on the drop-down list currently successfully complete the flow.
-- at September 2021, Inrupt.com is the only provider currently returning `"solid_oidc_supported": "https://solidproject.org/TR/solid-oidc"` in its configuration to show that it complies with Solid OIDC.  It completes the full flow and returns Userinfo.
+- at September 2021 not all the providers on the drop-down list successfully complete the flow.
+- at September 2021, Inrupt.com is the only provider returning `"solid_oidc_supported": "https://solidproject.org/TR/solid-oidc"` in its configuration to show that it complies with Solid OIDC.  It completes the full flow and returns Userinfo.
 - to view the full flow from a provider it is necessary to have an account with that provider
 
 ## Support
